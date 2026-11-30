@@ -125,6 +125,11 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dcn701d2">
+    <vendorCode>DCN701D2</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dnbsb1638s316z">
     <vendorCode>DNBSB1638S316Z</vendorCode>
     <brand>DeWALT</brand>
@@ -322,6 +327,16 @@
   </offer>
   <offer id="gone-fmht064985">
     <vendorCode>FMHT0-64985</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-fmht083236">
+    <vendorCode>FMHT0-83236</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-fmht083237">
+    <vendorCode>FMHT0-83237</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
