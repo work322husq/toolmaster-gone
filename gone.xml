@@ -140,6 +140,11 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dt2978">
+    <vendorCode>DT2978</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dt3507">
     <vendorCode>DT3507</vendorCode>
     <brand>DeWALT</brand>
@@ -147,6 +152,11 @@
   </offer>
   <offer id="gone-dt50015">
     <vendorCode>DT50015</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-dt6812">
+    <vendorCode>DT6812</vendorCode>
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -195,6 +205,11 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dws5022">
+    <vendorCode>DWS5022</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dws5029">
     <vendorCode>DWS5029</vendorCode>
     <brand>DeWALT</brand>
@@ -213,6 +228,66 @@
   <offer id="gone-dxva192558">
     <vendorCode>DXVA19-2558</vendorCode>
     <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg1200s">
+    <vendorCode>EPG-1200S</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg2000ise">
+    <vendorCode>EPG-2000ISE</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg2400is">
+    <vendorCode>EPG-2400IS</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg2400is2023">
+    <vendorCode>EPG-2400IS_2023</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg3200s">
+    <vendorCode>EPG-3200S</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg3200seh">
+    <vendorCode>EPG-3200SEH</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg3300io">
+    <vendorCode>EPG-3300IO</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg3300ioq">
+    <vendorCode>EPG-3300IOQ</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg4500wi">
+    <vendorCode>EPG-4500WI</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg5500ioe">
+    <vendorCode>EPG-5500IOE</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg8000ioea">
+    <vendorCode>EPG-8000IOEA</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-epg8000ioeau">
+    <vendorCode>EPG-8000IOEAU</vendorCode>
+    <brand>EnerSol</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="gone-ewca12510">
@@ -467,6 +542,11 @@
   </offer>
   <offer id="gone-stht170429">
     <vendorCode>STHT1-70429</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-stht265155">
+    <vendorCode>STHT2-65155</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
