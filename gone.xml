@@ -405,11 +405,6 @@
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
-  <offer id="gone-fmht083236">
-    <vendorCode>FMHT0-83236</vendorCode>
-    <brand>STANLEY</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
   <offer id="gone-fmht083237">
     <vendorCode>FMHT0-83237</vendorCode>
     <brand>STANLEY</brand>
@@ -472,6 +467,11 @@
   </offer>
   <offer id="gone-sta26130">
     <vendorCode>STA26130</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-sta26135">
+    <vendorCode>STA26135</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
