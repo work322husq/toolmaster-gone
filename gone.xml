@@ -430,11 +430,6 @@
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
-  <offer id="gone-fmst175769">
-    <vendorCode>FMST1-75769</vendorCode>
-    <brand>STANLEY</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
   <offer id="gone-sfmcd711c2k">
     <vendorCode>SFMCD711C2K</vendorCode>
     <brand>STANLEY</brand>
@@ -582,11 +577,6 @@
   </offer>
   <offer id="gone-stst407111">
     <vendorCode>STST40711-1</vendorCode>
-    <brand>STANLEY</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
-  <offer id="gone-stst757851">
-    <vendorCode>STST75785-1</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
