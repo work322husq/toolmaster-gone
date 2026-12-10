@@ -490,6 +490,11 @@
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-sta61041">
+    <vendorCode>STA61041</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-sta80300">
     <vendorCode>STA80300</vendorCode>
     <brand>STANLEY</brand>
