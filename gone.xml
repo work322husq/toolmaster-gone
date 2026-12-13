@@ -1,12 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <offers>
-  <offer id="gone-bdcsfl20c">
-    <vendorCode>BDCSFL20C</vendorCode>
+  <offer id="gone-bchts3625l1">
+    <vendorCode>BCHTS3625L1</vendorCode>
     <brand>BLACK+DECKER</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="gone-bdhr26kr">
     <vendorCode>BDHR26KR</vendorCode>
+    <brand>BLACK+DECKER</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-bl188kb">
+    <vendorCode>BL188KB</vendorCode>
     <brand>BLACK+DECKER</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -195,11 +200,6 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
-  <offer id="gone-dws5022">
-    <vendorCode>DWS5022</vendorCode>
-    <brand>DeWALT</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
   <offer id="gone-dws5029">
     <vendorCode>DWS5029</vendorCode>
     <brand>DeWALT</brand>
@@ -218,6 +218,21 @@
   <offer id="gone-dxva192558">
     <vendorCode>DXVA19-2558</vendorCode>
     <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-eca300poly">
+    <vendorCode>ECA-300POLY</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-eca300vinyl">
+    <vendorCode>ECA-300VINYL</vendorCode>
+    <brand>EnerSol</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-eca585epoxy">
+    <vendorCode>ECA-585EPOXY</vendorCode>
+    <brand>EnerSol</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="gone-epg1200s">
@@ -435,11 +450,6 @@
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
-  <offer id="gone-sfmck469m2">
-    <vendorCode>SFMCK469M2</vendorCode>
-    <brand>STANLEY</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
   <offer id="gone-sfmcs701m1sfmcs600b">
     <vendorCode>SFMCS701M1+SFMCS600B</vendorCode>
     <brand>STANLEY</brand>
@@ -542,6 +552,11 @@
   </offer>
   <offer id="gone-stht170429">
     <vendorCode>STHT1-70429</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-stht228043">
+    <vendorCode>STHT2-28043</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
