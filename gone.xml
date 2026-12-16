@@ -375,6 +375,11 @@
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-192066">
+    <vendorCode>1-92-066</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-192067">
     <vendorCode>1-92-067</vendorCode>
     <brand>STANLEY</brand>
@@ -592,6 +597,11 @@
   </offer>
   <offer id="gone-stht808800">
     <vendorCode>STHT80880-0</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-stst171962">
+    <vendorCode>STST1-71962</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
