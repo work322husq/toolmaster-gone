@@ -1,5 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <offers>
+  <offer id="gone-a7065">
+    <vendorCode>A7065</vendorCode>
+    <brand>BLACK+DECKER</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-bchts3625l1">
     <vendorCode>BCHTS3625L1</vendorCode>
     <brand>BLACK+DECKER</brand>
@@ -130,6 +135,11 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dcm565p1">
+    <vendorCode>DCM565P1</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dcn680n">
     <vendorCode>DCN680N</vendorCode>
     <brand>DeWALT</brand>
@@ -202,6 +212,11 @@
   </offer>
   <offer id="gone-dwf4000250">
     <vendorCode>DWF4000250</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-dws5022">
+    <vendorCode>DWS5022</vendorCode>
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -380,11 +395,6 @@
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
-  <offer id="gone-192066">
-    <vendorCode>1-92-066</vendorCode>
-    <brand>STANLEY</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
   <offer id="gone-192067">
     <vendorCode>1-92-067</vendorCode>
     <brand>STANLEY</brand>
@@ -417,11 +427,6 @@
   </offer>
   <offer id="gone-fmc710d2">
     <vendorCode>FMC710D2</vendorCode>
-    <brand>STANLEY</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
-  <offer id="gone-fmht062649">
-    <vendorCode>FMHT0-62649</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -612,11 +617,6 @@
   </offer>
   <offer id="gone-stht808800">
     <vendorCode>STHT80880-0</vendorCode>
-    <brand>STANLEY</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
-  <offer id="gone-stst171962">
-    <vendorCode>STST1-71962</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
