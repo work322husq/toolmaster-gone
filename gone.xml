@@ -130,6 +130,11 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dck266p3">
+    <vendorCode>DCK266P3</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dcm565n">
     <vendorCode>DCM565N</vendorCode>
     <brand>DeWALT</brand>
@@ -617,6 +622,11 @@
   </offer>
   <offer id="gone-stht808800">
     <vendorCode>STHT80880-0</vendorCode>
+    <brand>STANLEY</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-stst171962">
+    <vendorCode>STST1-71962</vendorCode>
     <brand>STANLEY</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
