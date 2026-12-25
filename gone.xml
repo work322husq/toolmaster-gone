@@ -175,6 +175,11 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dt70905">
+    <vendorCode>DT70905</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dt7440">
     <vendorCode>DT7440</vendorCode>
     <brand>DeWALT</brand>
