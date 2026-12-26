@@ -90,6 +90,11 @@
     <brand>BLACK+DECKER</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-21671be">
+    <vendorCode>21671B-E</vendorCode>
+    <brand>BOSTITCH</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-mrc6e">
     <vendorCode>MRC6-E</vendorCode>
     <brand>BOSTITCH</brand>
