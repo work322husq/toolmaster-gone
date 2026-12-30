@@ -150,6 +150,11 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dcn680d2">
+    <vendorCode>DCN680D2</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dcn680n">
     <vendorCode>DCN680N</vendorCode>
     <brand>DeWALT</brand>
