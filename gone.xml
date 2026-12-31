@@ -10,11 +10,6 @@
     <brand>BLACK+DECKER</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
-  <offer id="gone-bdhr26kr">
-    <vendorCode>BDHR26KR</vendorCode>
-    <brand>BLACK+DECKER</brand>
-    <stock_quantity>0</stock_quantity>
-  </offer>
   <offer id="gone-bl188kb">
     <vendorCode>BL188KB</vendorCode>
     <brand>BLACK+DECKER</brand>
@@ -105,6 +100,11 @@
     <brand>BOSTITCH</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-170324">
+    <vendorCode>1-70-324</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-5601400023">
     <vendorCode>5601400023</vendorCode>
     <brand>DeWALT</brand>
@@ -122,6 +122,11 @@
   </offer>
   <offer id="gone-dcb548">
     <vendorCode>DCB548</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-dcd86mm1t">
+    <vendorCode>DCD86MM1T</vendorCode>
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -157,6 +162,11 @@
   </offer>
   <offer id="gone-dcn680n">
     <vendorCode>DCN680N</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-de6292">
+    <vendorCode>DE6292</vendorCode>
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -240,13 +250,33 @@
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dws5025">
+    <vendorCode>DWS5025</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dws5029">
     <vendorCode>DWS5029</vendorCode>
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="gone-dwst833461m">
+    <vendorCode>DWST83346-1M</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-dwst833471m">
+    <vendorCode>DWST83347-1M</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="gone-dwst835221">
     <vendorCode>DWST83522-1</vendorCode>
+    <brand>DeWALT</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-dwst835229">
+    <vendorCode>DWST83522-9</vendorCode>
     <brand>DeWALT</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -667,6 +697,11 @@
   </offer>
   <offer id="gone-sbs12li">
     <vendorCode>SBS12Li</vendorCode>
+    <brand>Sequoia</brand>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="gone-sbs12xxuni">
+    <vendorCode>SBS12XX-UNI</vendorCode>
     <brand>Sequoia</brand>
     <stock_quantity>0</stock_quantity>
   </offer>
